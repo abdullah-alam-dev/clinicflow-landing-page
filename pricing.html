@@ -3,94 +3,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pricing - ClinicFlow</title>
+    <title>Pricing | ClinicFlow Plans for Every Clinic</title>
+    <meta name="description" content="Transparent monthly and yearly ClinicFlow plans for single-doctor practices, polyclinics and hospitals. No setup fees, save 20% with yearly billing.">
+    <meta name="theme-color" content="#0A1628">
+    <link rel="canonical" href="https://abdullah-alam-dev.github.io/clinicflow-landing-page/pricing.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ClinicFlow">
+    <meta property="og:title" content="Pricing | ClinicFlow Plans for Every Clinic">
+    <meta property="og:description" content="Transparent monthly and yearly ClinicFlow plans for single-doctor practices, polyclinics and hospitals. No setup fees, save 20% with yearly billing.">
+    <meta property="og:url" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/pricing.html">
+    <meta property="og:image" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/screenshots/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300C9B1'/%3E%3Cpath d='M26 12h12v14h14v12H38v14H26V38H12V26h14z' fill='%230A1628'/%3E%3C/svg%3E">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
-            <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
-            <div class="nav-links">
-                <a href="index.html" class="nav-item">Home</a>
-                <a href="features.html" class="nav-item">Features</a>
-                <a href="how-it-works.html" class="nav-item">How It Works</a>
-                <a href="pricing.html" class="nav-item" style="color:var(--accent)">Pricing</a>
-                <a href="about.html" class="nav-item">About</a>
-                <a href="contact.html" class="nav-item">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Request Demo</a>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="container" style="padding-top: 10rem; padding-bottom: 2rem; text-align:center;">
-        <h1 class="section-title">Transparent Pricing Plans</h1>
-        <p class="section-subtitle">Affordable SaaS subscriptions tailored for Pakistani clinics of all sizes. No hidden setup fees.</p>
+    <header class="site-header">
+        <nav class="container navbar" aria-label="Primary">
+            <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                <span class="logo-text"><span>Clinic</span>Flow</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-menu" id="primary-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="pricing.html" class="nav-link" aria-current="page">Pricing</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Request Demo</a>
+            </div>
+        </nav>
     </header>
 
-    <section class="container" style="padding-bottom: 8rem;">
-        <div class="grid-3">
-            <!-- Plan 1 -->
-            <div class="glass-card pricing-card">
-                <h3>Starter Clinic</h3>
-                <div class="price">₨ 5,000<span>/mo</span></div>
-                <p style="color:var(--text-muted); margin-bottom:1.5rem">Perfect for single-doctor individual practices.</p>
-                <ul class="pricing-features">
-                    <li><i class="fas fa-check"></i> Digital Token System</li>
-                    <li><i class="fas fa-check"></i> LCD Display Integration</li>
-                    <li><i class="fas fa-check"></i> 1 Doctor Portal</li>
-                    <li><i class="fas fa-check"></i> 1 Reception Portal</li>
-                    <li style="color:rgba(255,255,255,0.2)"><i class="fas fa-times"></i> Urdu Voice Calling</li>
-                    <li style="color:rgba(255,255,255,0.2)"><i class="fas fa-times"></i> Digital Prescriptions</li>
-                </ul>
-                <a href="contact.html" class="btn btn-outline" style="width:100%">Choose Starter</a>
+    <main id="main" tabindex="-1">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow reveal">Pricing</span>
+                <h1 class="reveal" id="page-title">Transparent <span class="text-gradient">Pricing Plans</span></h1>
+                <p class="section-subtitle reveal delay-1">Affordable subscriptions tailored for Pakistani clinics of all sizes. No hidden setup fees.</p>
             </div>
+        </section>
 
-            <!-- Plan 2 -->
-            <div class="glass-card pricing-card popular">
-                <div class="popular-badge">Most Popular</div>
-                <h3>Professional Clinic</h3>
-                <div class="price">₨ 12,000<span>/mo</span></div>
-                <p style="color:var(--text-muted); margin-bottom:1.5rem">Best for standard multi-doctor clinics & polyclinics.</p>
-                <ul class="pricing-features">
-                    <li><i class="fas fa-check"></i> Digital Token System</li>
-                    <li><i class="fas fa-check"></i> LCD Display Integration</li>
-                    <li><i class="fas fa-check"></i> Up to 5 Doctor Portals</li>
-                    <li><i class="fas fa-check"></i> Patient History Module</li>
-                    <li><i class="fas fa-check"></i> Urdu Voice Calling</li>
-                    <li><i class="fas fa-check"></i> Digital Prescriptions</li>
+        <section class="section section--tight-top" aria-label="Plans">
+            <div class="container">
+                <div class="billing-wrap reveal">
+                    <div class="billing-toggle" role="group" aria-label="Billing period">
+                        <button type="button" class="billing-option" data-billing="monthly" aria-pressed="true">Monthly</button>
+                        <button type="button" class="billing-option" data-billing="yearly" aria-pressed="false">Yearly <span class="save-badge">Save 20%</span></button>
+                        <span class="billing-indicator" aria-hidden="true"></span>
+                    </div>
+                    <p class="billing-hint">Switch to yearly billing and get more than two months free.</p>
+                    <p class="sr-only" id="billing-status" aria-live="polite"></p>
+                </div>
+
+                <div class="grid-3 pricing-grid">
+                    <article class="glass-card glass-card--hover pricing-card reveal" aria-labelledby="plan-starter">
+                        <h2 class="h3" id="plan-starter">Starter Clinic</h2>
+                        <p class="plan-desc">Perfect for single-doctor individual practices.</p>
+                        <p class="price"><span class="price-main"><span class="price-currency">&#8360;</span><span class="price-amount" data-monthly="5000" data-yearly="4000">5,000</span></span><span class="price-period">/ month</span></p>
+                        <p class="price-note">Billed monthly &middot; cancel anytime</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Digital Token System</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>LCD Display Integration</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>1 Doctor Portal</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>1 Reception Portal</span></li>
+                            <li class="is-excluded"><i class="fas fa-xmark" aria-hidden="true"></i> <span><span class="sr-only">Not included: </span>Urdu Voice Calling</span></li>
+                            <li class="is-excluded"><i class="fas fa-xmark" aria-hidden="true"></i> <span><span class="sr-only">Not included: </span>Digital Prescriptions</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline btn-block">Choose Starter</a>
+                    </article>
+
+                    <article class="glass-card glass-card--hover pricing-card pricing-card--popular reveal delay-1" aria-labelledby="plan-pro">
+                        <span class="popular-badge">Most Popular</span>
+                        <h2 class="h3" id="plan-pro">Professional Clinic</h2>
+                        <p class="plan-desc">Best for multi-doctor clinics &amp; polyclinics.</p>
+                        <p class="price"><span class="price-main"><span class="price-currency">&#8360;</span><span class="price-amount" data-monthly="12000" data-yearly="9600">12,000</span></span><span class="price-period">/ month</span></p>
+                        <p class="price-note">Billed monthly &middot; cancel anytime</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Everything in Starter</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Up to 5 Doctor Portals</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Patient History Module</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Urdu Voice Calling</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Digital Prescriptions</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>WhatsApp Sharing</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary btn-block">Choose Professional</a>
+                    </article>
+
+                    <article class="glass-card glass-card--hover pricing-card reveal delay-2" aria-labelledby="plan-enterprise">
+                        <h2 class="h3" id="plan-enterprise">Enterprise Clinic</h2>
+                        <p class="plan-desc">For large hospitals &amp; advanced care facilities.</p>
+                        <p class="price"><span class="price-main"><span class="price-currency">&#8360;</span><span class="price-amount" data-monthly="25000" data-yearly="20000">25,000</span></span><span class="price-period">/ month</span></p>
+                        <p class="price-note">Billed monthly &middot; cancel anytime</p>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Unlimited Doctor Portals</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Multi-LCD Displays</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Pharmacy Integration</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Full Accounts Dashboard</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>Advanced Analytics</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span>24/7 Priority Support</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline btn-block">Contact Sales</a>
+                    </article>
+                </div>
+
+                <ul class="pricing-assurance reveal">
+                    <li><i class="fas fa-circle-check" aria-hidden="true"></i>No setup fees</li>
+                    <li><i class="fas fa-circle-check" aria-hidden="true"></i>Free staff training</li>
+                    <li><i class="fas fa-circle-check" aria-hidden="true"></i>Upgrade or downgrade anytime</li>
                 </ul>
-                <a href="contact.html" class="btn btn-primary" style="width:100%">Choose Professional</a>
             </div>
+        </section>
 
-            <!-- Plan 3 -->
-            <div class="glass-card pricing-card">
-                <h3>Enterprise Clinic</h3>
-                <div class="price">₨ 25,000<span>/mo</span></div>
-                <p style="color:var(--text-muted); margin-bottom:1.5rem">For large hospitals & advanced care facilities.</p>
-                <ul class="pricing-features">
-                    <li><i class="fas fa-check"></i> Unlimited Doctor Portals</li>
-                    <li><i class="fas fa-check"></i> Multi-LCD Displays</li>
-                    <li><i class="fas fa-check"></i> Pharmacy Integration</li>
-                    <li><i class="fas fa-check"></i> Full Accounts Dashboard</li>
-                    <li><i class="fas fa-check"></i> Advanced Analytics</li>
-                    <li><i class="fas fa-check"></i> 24/7 Priority Support</li>
-                </ul>
-                <a href="contact.html" class="btn btn-outline" style="width:100%">Contact Sales</a>
+        <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">FAQ</span>
+                    <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Everything you need to know before getting started.</p>
+                </div>
+                <div class="faq-list reveal">
+                    <details class="faq-item" name="faq" open>
+                        <summary>Do I need special hardware to use ClinicFlow?<span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><p>No. ClinicFlow runs in the browser on any computer at reception and in the doctor's room. For the waiting-room display, any smart TV or LCD connected to a small PC or streaming stick will work.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>How does the Urdu voice announcement work?<span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><p>When a doctor clicks &ldquo;Call Next&rdquo;, the display screen plays a clear Urdu announcement with the token number and room through the TV's speakers. Doctors can repeat a call with one click.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>How long does setup take?<span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><p>Most clinics are live within three days. We configure your doctors, rooms and display, then run a short training session for your reception and medical staff.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>Is our patient data secure?<span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><p>Every staff member has their own login, and role-based permissions ensure reception, doctors and admins only see what they need. Records are backed up automatically every day.</p></div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary>Can I switch plans later?<span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer"><p>Yes. You can upgrade or downgrade at any time, and changes apply from your next billing cycle. Yearly plans are billed upfront at a 20% discount.</p></div>
+                    </details>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <div class="container text-center">
+        <section class="section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <h2 id="cta-title">Not Sure Which Plan Fits?</h2>
+                    <p>Tell us about your clinic and we'll recommend the right setup, no obligation.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Talk to Our Team <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                        <span class="logo-text"><span>Clinic</span>Flow</span>
+                    </a>
+                    <p>The clinic management system designed for modern healthcare facilities in Pakistan: tokens, displays, Urdu voice calling and digital prescriptions in one place.</p>
+                </div>
+                <div>
+                    <h2 class="footer-title">Product</h2>
+                    <ul class="footer-links">
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Request a Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Company</h2>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html#faq">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Get in Touch</h2>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:sales@clinicflow.pk">sales@clinicflow.pk</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+923001234567">+92 300 1234567</a></li>
+                        <li><i class="fas fa-location-dot" aria-hidden="true"></i><span>Tariq Road, Karachi, Pakistan</span></li>
+                    </ul>
+                </div>
+            </div>
             <div class="footer-bottom">
-                <div class="logo"><span style="color:#fff">Clinic</span>Flow</div>
-                <p>&copy; 2026 ClinicFlow System.</p>
+                <p>&copy; <span data-year>2026</span> ClinicFlow. A concept product. All rights reserved.</p>
+                <p>Designed &amp; built by <a href="https://github.com/abdullah-alam-dev" target="_blank" rel="noopener">Abdullah Alam</a> for SMIT.</p>
             </div>
         </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 </body>
 </html>

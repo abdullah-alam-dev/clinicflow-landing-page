@@ -3,113 +3,265 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Features - ClinicFlow System</title>
+    <title>Features | ClinicFlow Clinic Management System</title>
+    <meta name="description" content="Digital token management, LCD queue displays, Urdu voice calling, a dedicated doctor panel, patient history and admin analytics: explore every ClinicFlow feature.">
+    <meta name="theme-color" content="#0A1628">
+    <link rel="canonical" href="https://abdullah-alam-dev.github.io/clinicflow-landing-page/features.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ClinicFlow">
+    <meta property="og:title" content="Features | ClinicFlow Clinic Management System">
+    <meta property="og:description" content="Digital token management, LCD queue displays, Urdu voice calling, a dedicated doctor panel, patient history and admin analytics: explore every ClinicFlow feature.">
+    <meta property="og:url" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/features.html">
+    <meta property="og:image" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/screenshots/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300C9B1'/%3E%3Cpath d='M26 12h12v14h14v12H38v14H26V38H12V26h14z' fill='%230A1628'/%3E%3C/svg%3E">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <style>
-        .feat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 6rem; }
-        .feat-img { width: 100%; height: 350px; background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(0,201,177,0.1)); border: 1px solid var(--glass-border); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 6rem; color: var(--accent); box-shadow: var(--glass-shadow); }
-        @media(max-width: 768px) { .feat-row { grid-template-columns: 1fr; gap: 2rem; text-align: center; } .feat-row:nth-child(even) .feat-content { order: -1; } }
-    </style>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
-            <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
-            <div class="nav-links">
-                <a href="index.html" class="nav-item">Home</a>
-                <a href="features.html" class="nav-item" style="color:var(--accent)">Features</a>
-                <a href="how-it-works.html" class="nav-item">How It Works</a>
-                <a href="pricing.html" class="nav-item">Pricing</a>
-                <a href="about.html" class="nav-item">About</a>
-                <a href="contact.html" class="nav-item">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Request Demo</a>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="container" style="padding-top: 10rem; padding-bottom: 4rem; text-align:center;">
-        <h1 class="section-title">Powerful Clinic Features</h1>
-        <p class="section-subtitle">Explore all the robust tools available in the ClinicFlow system designed to automate your entire workflow.</p>
+    <header class="site-header">
+        <nav class="container navbar" aria-label="Primary">
+            <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                <span class="logo-text"><span>Clinic</span>Flow</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-menu" id="primary-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link" aria-current="page">Features</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Request Demo</a>
+            </div>
+        </nav>
     </header>
 
-    <section class="container">
-        <!-- Feature 1 -->
-        <div class="feat-row">
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">Digital Token Management</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Eliminate the chaos of manual token distribution. Generate digital tokens sequentially or based on specific doctor queues. Manage walk-in and priority patients effortlessly from the reception panel.</p>
-                <ul style="list-style:none; line-height:2; color:var(--text-main)">
-                    <li><i class="fas fa-check" style="color:var(--accent); margin-right:10px"></i> Multi-doctor queue support</li>
-                    <li><i class="fas fa-check" style="color:var(--accent); margin-right:10px"></i> Priority/Emergency patient override</li>
-                </ul>
+    <main id="main" tabindex="-1">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow reveal">Features</span>
+                <h1 class="reveal" id="page-title">Powerful Clinic <span class="text-gradient">Features</span></h1>
+                <p class="section-subtitle reveal delay-1">Explore the tools inside ClinicFlow, designed to automate your entire workflow from the reception desk to the doctor's room.</p>
             </div>
-            <div class="feat-img"><i class="fas fa-ticket-alt"></i></div>
-        </div>
+        </section>
 
-        <!-- Feature 2 -->
-        <div class="feat-row">
-            <div class="feat-img"><i class="fas fa-tv"></i></div>
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">LCD Display Integration</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Connect any Smart TV or LCD directly to the system. Provide clear visibility to patients in the waiting room regarding the current token being served across multiple rooms.</p>
+        <section class="section section--tight-top" aria-label="Feature details">
+            <div class="container">
+                <article class="feature-row">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Reception</span>
+                        <h2>Digital Token Management</h2>
+                        <p>Eliminate the chaos of manual token distribution. Generate digital tokens sequentially or per doctor queue, and manage walk-in and priority patients effortlessly from the reception panel.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Multi-doctor queue support</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Priority / emergency patient override</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Printable token receipts</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-ticket"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-ticket"></i> Token T-48 issued</span>
+                        <span class="floating-chip chip-b"><i class="fas fa-bolt"></i> Priority patient</span>
+                    </div>
+                </article>
+
+                <article class="feature-row feature-row--reverse">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Waiting room</span>
+                        <h2>LCD Display Integration</h2>
+                        <p>Connect any smart TV or LCD directly to the system. Patients in the waiting room always know which token is being served, across multiple rooms.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Works in any modern browser</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Separate columns per doctor room</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Large, high-contrast numbers</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-tv"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-display"></i> Room 2 &middot; T-31</span>
+                        <span class="floating-chip chip-b"><i class="fas fa-users"></i> 9 waiting</span>
+                    </div>
+                </article>
+
+                <article class="feature-row">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Accessibility</span>
+                        <h2>Urdu Voice Calling System</h2>
+                        <p>Automated Urdu speech announcements play whenever a doctor clicks &ldquo;Call Next&rdquo;, so every patient is reached without staff shouting names across the hall.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Natural Urdu and English voices</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Announces token and room number</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> One-click repeat call</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-volume-high"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-language"></i> Urdu voice</span>
+                        <span class="floating-chip chip-b"><i class="fas fa-rotate-right"></i> Repeat call</span>
+                    </div>
+                </article>
+
+                <article class="feature-row feature-row--reverse">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Doctors</span>
+                        <h2>Dedicated Doctor Panel</h2>
+                        <p>A clean interface for doctors to manage their queue, view patient medical history, add notes and generate digital prescriptions in one click.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Saved prescription templates</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Print or share via WhatsApp</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Consultation notes per visit</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-user-doctor"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-bell"></i> Call next patient</span>
+                        <span class="floating-chip chip-b"><i class="fab fa-whatsapp"></i> Rx shared</span>
+                    </div>
+                </article>
+
+                <article class="feature-row">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Records</span>
+                        <h2>Comprehensive Patient History</h2>
+                        <p>Maintain secure lifetime records. Pull up any patient by phone number to see previous diagnoses, prescriptions and visit dates.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Instant search by phone number</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Full visit timeline</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Access limited by role</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-file-medical"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-magnifying-glass"></i> 0300 1234567</span>
+                        <span class="floating-chip chip-b"><i class="fas fa-clock-rotate-left"></i> 14 past visits</span>
+                    </div>
+                </article>
+
+                <article class="feature-row feature-row--reverse">
+                    <div class="feature-content reveal">
+                        <span class="feature-tag">Management</span>
+                        <h2>Admin Dashboard &amp; Analytics</h2>
+                        <p>Review daily clinic performance at a glance: revenue, patient count per doctor, waiting times and detailed financial reports.</p>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Daily, weekly and monthly reports</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Per-doctor performance</li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> Export to Excel / PDF</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual reveal delay-1" aria-hidden="true">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="floating-chip chip-a"><i class="fas fa-arrow-trend-up"></i> Revenue this week</span>
+                        <span class="floating-chip chip-b"><i class="fas fa-stopwatch"></i> Avg wait 11 min</span>
+                    </div>
+                </article>
             </div>
-        </div>
+        </section>
 
-        <!-- Feature 3 -->
-        <div class="feat-row">
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">Urdu Voice Calling System</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Automated Urdu speech announcements whenever a doctor clicks 'Call Next'. Make it accessible for all patients in Pakistan without relying on manual shouting from staff.</p>
+        <section class="section section--alt" aria-labelledby="more-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">And more</span>
+                    <h2 class="section-title" id="more-title">Everything Else You'd Expect</h2>
+                    <p class="section-subtitle">The small details that make a system dependable day after day.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="glass-card mini-feature reveal">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i></span>
+                        <div><h3>Automatic Backups</h3><p>Your records are backed up daily so nothing is ever lost.</p></div>
+                    </div>
+                    <div class="glass-card mini-feature reveal delay-1">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-mobile-screen" aria-hidden="true"></i></span>
+                        <div><h3>Works on Any Device</h3><p>Desktop, tablet or phone, with no installation required.</p></div>
+                    </div>
+                    <div class="glass-card mini-feature reveal delay-2">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-code-branch" aria-hidden="true"></i></span>
+                        <div><h3>Multi-Branch Ready</h3><p>Manage several clinic locations from one admin account.</p></div>
+                    </div>
+                    <div class="glass-card mini-feature reveal">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-print" aria-hidden="true"></i></span>
+                        <div><h3>Print-Ready Receipts</h3><p>Tokens and prescriptions formatted for thermal and A4 printers.</p></div>
+                    </div>
+                    <div class="glass-card mini-feature reveal delay-1">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-lock" aria-hidden="true"></i></span>
+                        <div><h3>Secure Logins</h3><p>Individual accounts for every staff member with role permissions.</p></div>
+                    </div>
+                    <div class="glass-card mini-feature reveal delay-2">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-headset" aria-hidden="true"></i></span>
+                        <div><h3>Local Support</h3><p>Onboarding and support from a team that speaks your language.</p></div>
+                    </div>
+                </div>
             </div>
-            <div class="feat-img"><i class="fas fa-volume-up"></i></div>
-        </div>
+        </section>
 
-        <!-- Feature 4 -->
-        <div class="feat-row">
-            <div class="feat-img"><i class="fas fa-user-md"></i></div>
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">Dedicated Doctor Panel</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">A clean interface for doctors to manage their queue, view patient medical history, add notes, and generate intelligent digital prescriptions in one click.</p>
+        <section class="section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <h2 id="cta-title">Experience the Full Flow</h2>
+                    <p>See how a patient moves from the front desk to a digital prescription in six simple steps.</p>
+                    <div class="cta-actions">
+                        <a href="how-it-works.html" class="btn btn-primary btn-lg">See How It Works <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="contact.html" class="btn btn-ghost btn-lg">Request a Demo</a>
+                    </div>
+                </div>
             </div>
-        </div>
+        </section>
+    </main>
 
-        <!-- Feature 5 -->
-        <div class="feat-row">
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">Comprehensive Patient History</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Maintain lifetime secure records. Pull up any patient using their phone number to see previous diagnoses, prescriptions, and visit dates.</p>
-            </div>
-            <div class="feat-img"><i class="fas fa-file-medical-alt"></i></div>
-        </div>
 
-        <!-- Feature 6 -->
-        <div class="feat-row">
-            <div class="feat-img"><i class="fas fa-chart-line"></i></div>
-            <div class="feat-content">
-                <h2 style="font-size:2.5rem; margin-bottom:1rem">Admin Dashboard & Analytics</h2>
-                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Overview daily clinic performance. See total revenue, patient count per doctor, waiting times, and comprehensive financial reports.</p>
-            </div>
-        </div>
-    </section>
-
-    <section style="background:rgba(255,255,255,0.02); padding: 4rem 0; text-align:center; border-top:1px solid var(--glass-border)">
+    <footer class="site-footer">
         <div class="container">
-            <h2 style="margin-bottom:2rem; font-size:2rem">Experience the Full Flow</h2>
-            <a href="how-it-works.html" class="btn btn-primary">See How It Works</a>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <div class="footer-bottom" style="border-top:none">
-                <div class="logo"><span style="color:#fff">Clinic</span>Flow</div>
-                <p>&copy; 2026 ClinicFlow System.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                        <span class="logo-text"><span>Clinic</span>Flow</span>
+                    </a>
+                    <p>The clinic management system designed for modern healthcare facilities in Pakistan: tokens, displays, Urdu voice calling and digital prescriptions in one place.</p>
+                </div>
+                <div>
+                    <h2 class="footer-title">Product</h2>
+                    <ul class="footer-links">
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Request a Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Company</h2>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html#faq">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Get in Touch</h2>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:sales@clinicflow.pk">sales@clinicflow.pk</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+923001234567">+92 300 1234567</a></li>
+                        <li><i class="fas fa-location-dot" aria-hidden="true"></i><span>Tariq Road, Karachi, Pakistan</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> ClinicFlow. A concept product. All rights reserved.</p>
+                <p>Designed &amp; built by <a href="https://github.com/abdullah-alam-dev" target="_blank" rel="noopener">Abdullah Alam</a> for SMIT.</p>
             </div>
         </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 </body>
 </html>

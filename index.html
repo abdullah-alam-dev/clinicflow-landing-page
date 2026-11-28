@@ -3,209 +3,392 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ClinicFlow - Smart Clinic Management</title>
+    <title>ClinicFlow | Smart Clinic Management for Pakistani Clinics</title>
+    <meta name="description" content="ClinicFlow replaces chaotic waiting rooms with digital tokens, LCD queue displays, Urdu voice announcements and digital prescriptions, all in one clinic management system.">
+    <meta name="theme-color" content="#0A1628">
+    <link rel="canonical" href="https://abdullah-alam-dev.github.io/clinicflow-landing-page/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ClinicFlow">
+    <meta property="og:title" content="ClinicFlow | Smart Clinic Management for Pakistani Clinics">
+    <meta property="og:description" content="Digital tokens, LCD queue displays, Urdu voice announcements and digital prescriptions in one simple system.">
+    <meta property="og:url" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/">
+    <meta property="og:image" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/screenshots/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300C9B1'/%3E%3Cpath d='M26 12h12v14h14v12H38v14H26V38H12V26h14z' fill='%230A1628'/%3E%3C/svg%3E">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
-            <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
-            <div class="nav-links">
-                <a href="index.html" class="nav-item">Home</a>
-                <a href="features.html" class="nav-item">Features</a>
-                <a href="how-it-works.html" class="nav-item">How It Works</a>
-                <a href="pricing.html" class="nav-item">Pricing</a>
-                <a href="about.html" class="nav-item">About</a>
-                <a href="contact.html" class="nav-item">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Request Demo</a>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="hero">
-        <div class="hero-bg-glow"></div>
-        <div class="floating-circle fc-1"></div>
-        <div class="floating-circle fc-2"></div>
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <h1>Smarter Clinics Start Here</h1>
-                <p>Modernize your healthcare facility with an all-in-one system built to eliminate waiting queues and improve patient care.</p>
-                <ul>
-                    <li>Digital Token System</li>
-                    <li>LCD Patient Display Integration</li>
-                    <li>Urdu Voice Announcements</li>
-                    <li>Digital Prescriptions & Patient History</li>
-                    <li>Role-Based Secure Access</li>
-                </ul>
-                <div class="hero-btns">
-                    <a href="contact.html" class="btn btn-primary">Request Demo</a>
-                    <a href="features.html" class="btn btn-outline">View Features</a>
-                </div>
+    <header class="site-header">
+        <nav class="container navbar" aria-label="Primary">
+            <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                <span class="logo-text"><span>Clinic</span>Flow</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-menu" id="primary-menu">
+                <a href="index.html" class="nav-link" aria-current="page">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Request Demo</a>
             </div>
-            <div class="hero-image">
-                <div class="mockup-card">
-                    <div style="display:flex; justify-content:space-between; border-bottom: 1px solid var(--glass-border); padding-bottom:1rem">
-                        <h3 style="color:var(--accent); margin:0;">Clinic Dashboard</h3>
-                        <i class="fas fa-bell"></i>
-                    </div>
-                    <div class="mockup-body">
-                        <div class="mockup-item">
-                            <div style="font-size:0.9rem; color:var(--text-muted)">Total Patients Today</div>
-                            <div style="font-size:1.8rem; font-weight:700">84</div>
-                        </div>
-                        <div class="mockup-item">
-                            <div style="font-size:0.9rem; color:var(--text-muted)">Waiting</div>
-                            <div style="font-size:1.8rem; font-weight:700">12</div>
-                        </div>
-                        <div class="mockup-item" style="grid-column: 1 / -1; display:flex; align-items:center; justify-content:space-between">
-                            <div>
-                                <div style="font-size:0.9rem; color:var(--text-muted)">Current Token Calling</div>
-                                <div style="font-size:2.5rem; font-weight:700; color:var(--accent)">T-32</div>
-                            </div>
-                            <div style="padding:10px; border-radius:50%; background:var(--accent); color:var(--bg-primary)"><i class="fas fa-volume-up"></i></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        </nav>
     </header>
 
-    <section class="container">
-        <h2 class="section-title">Common Clinic Problems Resolved</h2>
-        <p class="section-subtitle">We digitized every manual process to eliminate friction for both staff and patients.</p>
-        <div class="grid-3">
-            <div class="glass-card" style="text-align:center">
-                <div class="icon-wrapper" style="margin:0 auto 1.5rem; color:#ff4757; background:rgba(255,71,87,0.1); border-color:rgba(255,71,87,0.2)">
-                    <i class="fas fa-users-slash"></i>
-                </div>
-                <h3 class="card-title">Long Waiting Queues</h3>
-                <p class="card-text">Chaotic waiting areas are replaced with a calm, organized digital token system.</p>
-            </div>
-            <div class="glass-card" style="text-align:center">
-                <div class="icon-wrapper" style="margin:0 auto 1.5rem; color:#ffa502; background:rgba(255,165,2,0.1); border-color:rgba(255,165,2,0.2)">
-                    <i class="fas fa-file-prescription"></i>
-                </div>
-                <h3 class="card-title">Paper Prescriptions</h3>
-                <p class="card-text">No more eligible handwriting. Instantly print or send digital prescriptions.</p>
-            </div>
-            <div class="glass-card" style="text-align:center">
-                <div class="icon-wrapper" style="margin:0 auto 1.5rem; color:#ff6b81; background:rgba(255,107,129,0.1); border-color:rgba(255,107,129,0.2)">
-                    <i class="fas fa-history"></i>
-                </div>
-                <h3 class="card-title">No Patient History</h3>
-                <p class="card-text">Instantly pull up patient medical history with a single search.</p>
-            </div>
-        </div>
-    </section>
+    <main id="main" tabindex="-1">
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-grid-lines" aria-hidden="true"></div>
+            <div class="hero-bg-glow" aria-hidden="true"></div>
+            <div class="floating-circle fc-1" aria-hidden="true"></div>
+            <div class="floating-circle fc-2" aria-hidden="true"></div>
 
-    <section style="background: rgba(255,255,255,0.02); border-top:1px solid var(--glass-border); border-bottom:1px solid var(--glass-border)">
-        <div class="container">
-            <h2 class="section-title">Key Features Preview</h2>
-            <p class="section-subtitle">Everything you need to run a modern, digital healthcare facility.</p>
-            <div class="grid-4" style="margin-bottom: 3rem;">
-                <div class="glass-card">
-                    <i class="fas fa-ticket-alt icon-wrapper"></i>
-                    <h3 class="card-title">Digital Token System</h3>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="eyebrow reveal"><i class="fas fa-heart-pulse" aria-hidden="true"></i> Made for Pakistani clinics</span>
+                    <h1 class="hero-title reveal" id="hero-title">Smarter Clinics <span class="text-gradient">Start Here</span></h1>
+                    <p class="hero-lead reveal delay-1">Modernize your healthcare facility with an all-in-one system built to eliminate waiting queues and improve patient care.</p>
+                    <ul class="check-list hero-points reveal delay-1">
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Digital Token System</li>
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> LCD Patient Display</li>
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Urdu Voice Announcements</li>
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Digital Prescriptions</li>
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Patient History</li>
+                        <li><i class="fas fa-circle-check" aria-hidden="true"></i> Role-Based Secure Access</li>
+                    </ul>
+                    <div class="hero-btns reveal delay-2">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Request Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="features.html" class="btn btn-outline btn-lg">View Features</a>
+                    </div>
+                    <div class="hero-trust reveal delay-3">
+                        <span><i class="fas fa-bolt" aria-hidden="true"></i>Live in 3 days</span>
+                        <span><i class="fas fa-language" aria-hidden="true"></i>Urdu &amp; English</span>
+                        <span><i class="fas fa-shield-halved" aria-hidden="true"></i>No setup fees</span>
+                    </div>
                 </div>
-                <div class="glass-card">
-                    <i class="fas fa-tv icon-wrapper"></i>
-                    <h3 class="card-title">LCD Waiting Display</h3>
-                </div>
-                <div class="glass-card">
-                    <i class="fas fa-volume-up icon-wrapper"></i>
-                    <h3 class="card-title">Urdu Announcements</h3>
-                </div>
-                <div class="glass-card">
-                    <i class="fas fa-user-md icon-wrapper"></i>
-                    <h3 class="card-title">Doctor Panel</h3>
-                </div>
-                <div class="glass-card">
-                    <i class="fas fa-pills icon-wrapper"></i>
-                    <h3 class="card-title">Digital Prescriptions</h3>
-                </div>
-                <div class="glass-card">
-                    <i class="fas fa-folder-open icon-wrapper"></i>
-                    <h3 class="card-title">Secure Patient History</h3>
-                </div>
-                <div class="glass-card">
-                    <i class="fas fa-user-shield icon-wrapper"></i>
-                    <h3 class="card-title">Role-Based Access</h3>
-                </div>
-                <div class="glass-card" style="display:flex; align-items:center; justify-content:center; background:var(--accent);">
-                    <a href="features.html" style="color:var(--bg-primary); font-weight:bold; font-size:1.2rem;">See All Features &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section class="container" style="text-align:center">
-        <h2 class="section-title">How It Works Preview</h2>
-        <p class="section-subtitle">Complete clinic workflow in four easy steps.</p>
-        <div class="grid-4" style="text-align:left; margin-bottom: 2rem;">
-            <div>
-                <div style="font-size:2rem; font-weight:800; color:var(--accent); margin-bottom:1rem">01</div>
-                <h3>Patient Arrives</h3>
-                <p style="color:var(--text-muted)">Receptionist registers patient & assigns a digital token.</p>
+                <div class="hero-visual reveal delay-2">
+                    <div class="mockup-card" data-live-dashboard role="img" aria-label="Illustration of the ClinicFlow reception dashboard showing patients today, patients waiting, the token currently being called and the next patients in the queue.">
+                        <div class="mockup-header">
+                            <span class="mockup-title">Reception Dashboard</span>
+                            <span class="live-pill"><span class="live-dot"></span>Live</span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-item">
+                                <div class="mockup-label">Patients Today</div>
+                                <div class="mockup-value" data-patients>84</div>
+                            </div>
+                            <div class="mockup-item">
+                                <div class="mockup-label">Waiting</div>
+                                <div class="mockup-value" data-waiting>12</div>
+                            </div>
+                            <div class="mockup-item mockup-item--wide">
+                                <div>
+                                    <div class="mockup-label">Now Calling</div>
+                                    <div class="token-number" data-token-now>T-32</div>
+                                    <div class="mockup-meta" data-token-room>Room 3 &middot; Ayesha M.</div>
+                                </div>
+                                <div class="speaker"><i class="fas fa-volume-high"></i></div>
+                            </div>
+                            <div class="mockup-item mockup-item--list">
+                                <div class="mockup-label">Up Next</div>
+                                <ul class="queue-list" data-queue>
+                                    <li><span><span class="queue-token">T-33</span>Usman T.</span><span class="queue-room">Room 1</span></li>
+                                    <li><span><span class="queue-token">T-34</span>Hira N.</span><span class="queue-room">Room 2</span></li>
+                                    <li><span><span class="queue-token">T-35</span>Zain A.</span><span class="queue-room">Room 3</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-chip floating-chip--top" aria-hidden="true"><i class="fas fa-volume-high"></i> Urdu announcement played</div>
+                    <div class="floating-chip floating-chip--bottom" aria-hidden="true"><i class="fab fa-whatsapp"></i> Prescription sent to patient</div>
+                </div>
             </div>
-            <div>
-                <div style="font-size:2rem; font-weight:800; color:var(--accent); margin-bottom:1rem">02</div>
-                <h3>Token Displayed</h3>
-                <p style="color:var(--text-muted)">LCD screen automatically updates the waiting list.</p>
-            </div>
-            <div>
-                <div style="font-size:2rem; font-weight:800; color:var(--accent); margin-bottom:1rem">03</div>
-                <h3>Urdu Voice Call</h3>
-                <p style="color:var(--text-muted)">System announces token number in Urdu language.</p>
-            </div>
-            <div>
-                <div style="font-size:2rem; font-weight:800; color:var(--accent); margin-bottom:1rem">04</div>
-                <h3>Doctor Consultation</h3>
-                <p style="color:var(--text-muted)">Doctor views history & generates digital prescription.</p>
-            </div>
-        </div>
-        <a href="how-it-works.html" class="btn btn-outline">Check Detailed Workflow</a>
-    </section>
+        </section>
 
-    <section style="background:linear-gradient(135deg, rgba(0,201,177,0.1), rgba(10,22,40,0)); padding: 6rem 0; text-align:center; border-top:1px solid var(--glass-border)">
-        <div class="container">
-            <h2 class="section-title" style="font-size:3rem">Ready to Digitize Your Clinic?</h2>
-            <p class="section-subtitle">Designed for Pakistani Clinics • Urdu Language Support • Easy for Non-Technical Staff</p>
-            <a href="contact.html" class="btn btn-primary" style="font-size:1.2rem; padding: 1rem 3rem">Book a Free Demo</a>
-        </div>
-    </section>
+        <!-- Specialties strip -->
+        <section class="specialties" aria-labelledby="specialties-title">
+            <div class="container">
+                <h2 class="specialties-title" id="specialties-title">Built for every kind of practice</h2>
+            </div>
+            <div class="marquee">
+                <div class="marquee-track">
+                    <ul class="marquee-group">
+                        <li class="specialty"><i class="fas fa-stethoscope" aria-hidden="true"></i> General Practice</li>
+                        <li class="specialty"><i class="fas fa-tooth" aria-hidden="true"></i> Dental Clinics</li>
+                        <li class="specialty"><i class="fas fa-baby" aria-hidden="true"></i> Pediatrics</li>
+                        <li class="specialty"><i class="fas fa-person-pregnant" aria-hidden="true"></i> Gynecology</li>
+                        <li class="specialty"><i class="fas fa-eye" aria-hidden="true"></i> Eye Clinics</li>
+                        <li class="specialty"><i class="fas fa-hand-dots" aria-hidden="true"></i> Dermatology</li>
+                        <li class="specialty"><i class="fas fa-hospital" aria-hidden="true"></i> Polyclinics</li>
+                        <li class="specialty"><i class="fas fa-vial" aria-hidden="true"></i> Diagnostic Labs</li>
+                    </ul>
+                    <ul class="marquee-group" aria-hidden="true">
+                        <li class="specialty"><i class="fas fa-stethoscope"></i> General Practice</li>
+                        <li class="specialty"><i class="fas fa-tooth"></i> Dental Clinics</li>
+                        <li class="specialty"><i class="fas fa-baby"></i> Pediatrics</li>
+                        <li class="specialty"><i class="fas fa-person-pregnant"></i> Gynecology</li>
+                        <li class="specialty"><i class="fas fa-eye"></i> Eye Clinics</li>
+                        <li class="specialty"><i class="fas fa-hand-dots"></i> Dermatology</li>
+                        <li class="specialty"><i class="fas fa-hospital"></i> Polyclinics</li>
+                        <li class="specialty"><i class="fas fa-vial"></i> Diagnostic Labs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-    <footer>
+        <!-- Problems -->
+        <section class="section" aria-labelledby="problems-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">The problem</span>
+                    <h2 class="section-title" id="problems-title">Common Clinic Problems Resolved</h2>
+                    <p class="section-subtitle">We digitized every manual process to eliminate friction for both staff and patients.</p>
+                </div>
+                <div class="grid-3">
+                    <article class="glass-card glass-card--hover problem-card reveal">
+                        <div class="icon-wrapper icon-wrapper--danger"><i class="fas fa-users-slash" aria-hidden="true"></i></div>
+                        <h3>Long Waiting Queues</h3>
+                        <p>Crowds at the doctor's door and patients unsure when their turn will come.</p>
+                        <p class="solution"><i class="fas fa-arrow-right" aria-hidden="true"></i> Calm, organized digital tokens</p>
+                    </article>
+                    <article class="glass-card glass-card--hover problem-card reveal delay-1">
+                        <div class="icon-wrapper icon-wrapper--warning"><i class="fas fa-file-prescription" aria-hidden="true"></i></div>
+                        <h3>Paper Prescriptions</h3>
+                        <p>Illegible handwriting, lost prescription slips and repeated questions at the pharmacy.</p>
+                        <p class="solution"><i class="fas fa-arrow-right" aria-hidden="true"></i> Printed or WhatsApp e-prescriptions</p>
+                    </article>
+                    <article class="glass-card glass-card--hover problem-card reveal delay-2">
+                        <div class="icon-wrapper icon-wrapper--rose"><i class="fas fa-clock-rotate-left" aria-hidden="true"></i></div>
+                        <h3>No Patient History</h3>
+                        <p>Doctors start every visit from scratch with no record of past diagnoses or medicines.</p>
+                        <p class="solution"><i class="fas fa-arrow-right" aria-hidden="true"></i> Full history in a single search</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-band" aria-labelledby="stats-title">
+            <div class="container">
+                <h2 class="sr-only" id="stats-title">ClinicFlow at a glance</h2>
+                <div class="stats-grid reveal">
+                    <div class="stat">
+                        <div class="stat-value"><span data-count="60" data-suffix="%">60%</span></div>
+                        <p class="stat-label">Shorter perceived waiting time</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span data-count="90" data-suffix="s">90s</span></div>
+                        <p class="stat-label">Average patient registration</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span data-count="100" data-suffix="%">100%</span></div>
+                        <p class="stat-label">Paperless prescriptions &amp; records</p>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value"><span data-count="3" data-suffix=" days">3 days</span></div>
+                        <p class="stat-label">From sign-up to go-live</p>
+                    </div>
+                </div>
+                <p class="footnote">Figures are illustrative targets for this concept product.</p>
+            </div>
+        </section>
+
+        <!-- Features preview -->
+        <section class="section section--alt" aria-labelledby="features-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Features</span>
+                    <h2 class="section-title" id="features-title">Key Features Preview</h2>
+                    <p class="section-subtitle">Everything you need to run a modern, digital healthcare facility.</p>
+                </div>
+                <div class="grid-4">
+                    <article class="glass-card glass-card--hover feature-card reveal">
+                        <div class="icon-wrapper"><i class="fas fa-ticket" aria-hidden="true"></i></div>
+                        <h3>Digital Token System</h3>
+                        <p>Sequential or per-doctor tokens issued in seconds.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal delay-1">
+                        <div class="icon-wrapper"><i class="fas fa-tv" aria-hidden="true"></i></div>
+                        <h3>LCD Waiting Display</h3>
+                        <p>Any smart TV becomes a live queue board.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal delay-2">
+                        <div class="icon-wrapper"><i class="fas fa-volume-high" aria-hidden="true"></i></div>
+                        <h3>Urdu Announcements</h3>
+                        <p>Automatic voice calls when the doctor is ready.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal delay-3">
+                        <div class="icon-wrapper"><i class="fas fa-user-doctor" aria-hidden="true"></i></div>
+                        <h3>Doctor Panel</h3>
+                        <p>Queue, history and notes on one clean screen.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal">
+                        <div class="icon-wrapper"><i class="fas fa-pills" aria-hidden="true"></i></div>
+                        <h3>Digital Prescriptions</h3>
+                        <p>Print or share to WhatsApp in one click.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal delay-1">
+                        <div class="icon-wrapper"><i class="fas fa-folder-open" aria-hidden="true"></i></div>
+                        <h3>Secure Patient History</h3>
+                        <p>Lifetime records, searchable by phone number.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card reveal delay-2">
+                        <div class="icon-wrapper"><i class="fas fa-user-shield" aria-hidden="true"></i></div>
+                        <h3>Role-Based Access</h3>
+                        <p>Reception, doctor and admin see only what they need.</p>
+                    </article>
+                    <article class="glass-card glass-card--hover feature-card feature-card--cta reveal delay-3">
+                        <h3>And much more</h3>
+                        <p>Analytics, multi-room queues, data export.</p>
+                        <a href="features.html">See All Features <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works preview -->
+        <section class="section" aria-labelledby="steps-title">
+            <div class="container text-center">
+                <div class="section-head reveal">
+                    <span class="eyebrow">How it works</span>
+                    <h2 class="section-title" id="steps-title">From Arrival to Prescription</h2>
+                    <p class="section-subtitle">The complete clinic workflow in four easy steps.</p>
+                </div>
+                <ol class="steps-grid">
+                    <li class="step reveal">
+                        <span class="step-number" aria-hidden="true">01</span>
+                        <h3>Patient Arrives</h3>
+                        <p>Receptionist registers the patient and assigns a digital token.</p>
+                    </li>
+                    <li class="step reveal delay-1">
+                        <span class="step-number" aria-hidden="true">02</span>
+                        <h3>Token Displayed</h3>
+                        <p>The LCD screen automatically updates the waiting list.</p>
+                    </li>
+                    <li class="step reveal delay-2">
+                        <span class="step-number" aria-hidden="true">03</span>
+                        <h3>Urdu Voice Call</h3>
+                        <p>The system announces the token number in Urdu.</p>
+                    </li>
+                    <li class="step reveal delay-3">
+                        <span class="step-number" aria-hidden="true">04</span>
+                        <h3>Doctor Consultation</h3>
+                        <p>Doctor reviews history and generates a digital prescription.</p>
+                    </li>
+                </ol>
+                <a href="how-it-works.html" class="btn btn-outline reveal">See the Detailed Workflow <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section section--alt" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Testimonials</span>
+                    <h2 class="section-title" id="testimonials-title">Loved by Doctors and Staff</h2>
+                    <p class="section-subtitle">What a calmer waiting room feels like, in their own words.</p>
+                </div>
+                <div class="grid-3">
+                    <figure class="glass-card testimonial reveal">
+                        <div class="testimonial-stars" role="img" aria-label="Rated 5 out of 5"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <blockquote><p>&ldquo;Our waiting room used to be a crowd at the door. Now patients sit, watch the screen and hear their token called in Urdu. The difference was visible in the first week.&rdquo;</p></blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar" aria-hidden="true">SM</span>
+                            <span><strong>Dr. Sana Malik</strong><span>Family Physician</span></span>
+                        </figcaption>
+                    </figure>
+                    <figure class="glass-card testimonial reveal delay-1">
+                        <div class="testimonial-stars" role="img" aria-label="Rated 5 out of 5"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <blockquote><p>&ldquo;Our reception staff learned the system in a single afternoon. Registration takes seconds and returning patients are found instantly by phone number.&rdquo;</p></blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar avatar--alt" aria-hidden="true">IQ</span>
+                            <span><strong>Imran Qureshi</strong><span>Polyclinic Manager</span></span>
+                        </figcaption>
+                    </figure>
+                    <figure class="glass-card testimonial reveal delay-2">
+                        <div class="testimonial-stars" role="img" aria-label="Rated 5 out of 5"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <blockquote><p>&ldquo;Seeing a child's full visit history before they sit down changed how I consult. Prescriptions go straight to the parents' WhatsApp.&rdquo;</p></blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar avatar--rose" aria-hidden="true">HS</span>
+                            <span><strong>Dr. Hamza Siddiqui</strong><span>Pediatrician</span></span>
+                        </figcaption>
+                    </figure>
+                </div>
+                <p class="footnote">Testimonials are illustrative placeholders for this concept product.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <h2 id="cta-title">Ready to Digitize Your Clinic?</h2>
+                    <p>Designed for Pakistani clinics &middot; Urdu language support &middot; Easy for non-technical staff</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary btn-lg">Book a Free Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="pricing.html" class="btn btn-ghost btn-lg">View Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
         <div class="container">
             <div class="footer-grid">
-                <div>
-                    <div class="logo" style="margin-bottom:1rem"><span style="color:#fff">Clinic</span>Flow</div>
-                    <p style="color:var(--text-muted); max-width:300px">The robust clinic management system designed for modern healthcare facilities in Pakistan.</p>
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                        <span class="logo-text"><span>Clinic</span>Flow</span>
+                    </a>
+                    <p>The clinic management system designed for modern healthcare facilities in Pakistan: tokens, displays, Urdu voice calling and digital prescriptions in one place.</p>
                 </div>
                 <div>
-                    <h4 style="margin-bottom:1rem">Quick Links</h4>
+                    <h2 class="footer-title">Product</h2>
                     <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
                         <li><a href="features.html">Features</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
                         <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Request a Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Company</h2>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html#faq">FAQ</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 style="margin-bottom:1rem">Legal</h4>
-                    <ul class="footer-links">
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms of Service</a></li>
+                    <h2 class="footer-title">Get in Touch</h2>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:sales@clinicflow.pk">sales@clinicflow.pk</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+923001234567">+92 300 1234567</a></li>
+                        <li><i class="fas fa-location-dot" aria-hidden="true"></i><span>Tariq Road, Karachi, Pakistan</span></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 ClinicFlow System. All rights reserved.</p>
+                <p>&copy; <span data-year>2026</span> ClinicFlow. A concept product. All rights reserved.</p>
+                <p>Designed &amp; built by <a href="https://github.com/abdullah-alam-dev" target="_blank" rel="noopener">Abdullah Alam</a> for SMIT.</p>
             </div>
         </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 </body>
 </html>

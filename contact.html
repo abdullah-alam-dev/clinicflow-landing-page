@@ -3,102 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - ClinicFlow</title>
+    <title>Contact | Request a ClinicFlow Demo</title>
+    <meta name="description" content="Request a free personalized ClinicFlow demo or ask our team a question. Email, phone and office hours for our Karachi office.">
+    <meta name="theme-color" content="#0A1628">
+    <link rel="canonical" href="https://abdullah-alam-dev.github.io/clinicflow-landing-page/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ClinicFlow">
+    <meta property="og:title" content="Contact | Request a ClinicFlow Demo">
+    <meta property="og:description" content="Request a free personalized ClinicFlow demo or ask our team a question. Email, phone and office hours for our Karachi office.">
+    <meta property="og:url" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/contact.html">
+    <meta property="og:image" content="https://abdullah-alam-dev.github.io/clinicflow-landing-page/screenshots/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300C9B1'/%3E%3Cpath d='M26 12h12v14h14v12H38v14H26V38H12V26h14z' fill='%230A1628'/%3E%3C/svg%3E">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
-            <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
-            <div class="nav-links">
-                <a href="index.html" class="nav-item">Home</a>
-                <a href="features.html" class="nav-item">Features</a>
-                <a href="how-it-works.html" class="nav-item">How It Works</a>
-                <a href="pricing.html" class="nav-item">Pricing</a>
-                <a href="about.html" class="nav-item">About</a>
-                <a href="contact.html" class="nav-item" style="color:var(--accent)">Contact</a>
-                <a href="contact.html" class="btn btn-primary">Request Demo</a>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-    <header class="container" style="padding-top: 10rem; padding-bottom: 2rem; text-align:center;">
-        <h1 class="section-title">Get in Touch</h1>
-        <p class="section-subtitle">Reach out to request a personalized demo, or ask any questions about our system.</p>
+    <header class="site-header">
+        <nav class="container navbar" aria-label="Primary">
+            <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                <span class="logo-text"><span>Clinic</span>Flow</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-menu" id="primary-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link" aria-current="page">Contact</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Request Demo</a>
+            </div>
+        </nav>
     </header>
 
-    <section class="container" style="padding-bottom: 6rem;">
-        <div class="grid-2" style="gap: 4rem;">
-            <!-- Contact Form -->
-            <div class="glass-card">
-                <h3 style="margin-bottom:2rem; font-size:1.8rem">Send us a Message</h3>
-                <form action="#" method="POST">
-                    <div style="display:flex; gap:1.5rem">
-                        <div style="flex:1">
-                            <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Full Name</label>
-                            <input type="text" class="form-control" placeholder="Dr. Ali Ahmed">
-                        </div>
-                        <div style="flex:1">
-                            <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Clinic Name</label>
-                            <input type="text" class="form-control" placeholder="City Care Hospital">
-                        </div>
-                    </div>
-                    <div>
-                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Email Address</label>
-                        <input type="email" class="form-control" placeholder="doctor@clinic.com">
-                    </div>
-                    <div>
-                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Phone Number</label>
-                        <input type="tel" class="form-control" placeholder="0300 1234567">
-                    </div>
-                    <div>
-                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Your Message</label>
-                        <textarea class="form-control" placeholder="I would like to request a demo for my 3-doctor clinic..."></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" style="width:100%; border-radius:10px; padding:1rem; font-size:1.1rem">Submit Request</button>
-                </form>
+    <main id="main" tabindex="-1">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow reveal">Contact</span>
+                <h1 class="reveal" id="page-title">Get in <span class="text-gradient">Touch</span></h1>
+                <p class="section-subtitle reveal delay-1">Request a personalized demo or ask any questions about the system. We usually reply within one business day.</p>
             </div>
+        </section>
 
-            <!-- Contact Info -->
-            <div style="display:flex; flex-direction:column; justify-content:center">
-                <div style="margin-bottom:3rem">
-                    <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:2rem">
-                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Email Sales</h4>
-                            <p style="font-size:1.2rem; font-weight:700">sales@clinicflow.pk</p>
+        <section class="section section--tight-top" aria-label="Contact options">
+            <div class="container contact-grid">
+                <div class="glass-card form-card reveal">
+                    <form id="contact-form" action="#" method="post" novalidate>
+                        <h2>Send us a Message</h2>
+                        <p>Fields marked <span class="text-accent" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Full Name<span class="req" aria-hidden="true">*</span></label>
+                                <input class="form-control" type="text" id="name" name="name" placeholder="Dr. Ali Ahmed" autocomplete="name" required aria-describedby="name-error">
+                                <p class="form-error" id="name-error"></p>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="clinic">Clinic Name <span class="optional">(optional)</span></label>
+                                <input class="form-control" type="text" id="clinic" name="clinic" placeholder="City Care Clinic" autocomplete="organization" aria-describedby="clinic-error">
+                                <p class="form-error" id="clinic-error"></p>
+                            </div>
                         </div>
-                    </div>
-                    <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:2rem">
-                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-phone-alt"></i></div>
-                        <div>
-                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Call Us</h4>
-                            <p style="font-size:1.2rem; font-weight:700">+92 300 1234567</p>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address<span class="req" aria-hidden="true">*</span></label>
+                                <input class="form-control" type="email" id="email" name="email" placeholder="doctor@clinic.com" autocomplete="email" required aria-describedby="email-error">
+                                <p class="form-error" id="email-error"></p>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number<span class="req" aria-hidden="true">*</span></label>
+                                <input class="form-control" type="tel" id="phone" name="phone" placeholder="0300 1234567" autocomplete="tel" inputmode="tel" required aria-describedby="phone-error">
+                                <p class="form-error" id="phone-error"></p>
+                            </div>
                         </div>
-                    </div>
-                    <div style="display:flex; align-items:center; gap:1.5rem">
-                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-map-marker-alt"></i></div>
-                        <div>
-                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Office Location</h4>
-                            <p style="font-size:1.2rem; font-weight:700">Tariq Road, Karachi, Pakistan</p>
+
+                        <div class="form-group">
+                            <label class="form-label" for="size">Clinic Size<span class="req" aria-hidden="true">*</span></label>
+                            <select class="form-control" id="size" name="size" required aria-describedby="size-error">
+                                <option value="">Select the number of doctors</option>
+                                <option value="1">1 doctor</option>
+                                <option value="2-5">2 &ndash; 5 doctors</option>
+                                <option value="6-15">6 &ndash; 15 doctors</option>
+                                <option value="16+">16+ doctors / hospital</option>
+                            </select>
+                            <p class="form-error" id="size-error"></p>
                         </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Your Message<span class="req" aria-hidden="true">*</span></label>
+                            <textarea class="form-control" id="message" name="message" placeholder="I would like to request a demo for my 3-doctor clinic..." required maxlength="1000" aria-describedby="message-error message-count"></textarea>
+                            <div class="form-meta">
+                                <p class="form-error" id="message-error"></p>
+                                <p class="char-count" id="message-count">0 / 1000</p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">
+                            <span class="spinner" aria-hidden="true"></span>
+                            <span class="btn-label">Submit Request</span>
+                            <i class="fas fa-paper-plane btn-icon" aria-hidden="true"></i>
+                        </button>
+                        <p class="form-note"><i class="fas fa-circle-info" aria-hidden="true"></i> This is a front-end demo: the form is validated in your browser and no data is sent anywhere.</p>
+                    </form>
+
+                    <div class="form-success" id="form-success" tabindex="-1" hidden>
+                        <div class="success-icon" aria-hidden="true"><i class="fas fa-check"></i></div>
+                        <h2>Thank you, <span data-success-name>there</span>!</h2>
+                        <p>Your demo request has been received. Our team will contact you within one business day to schedule a walkthrough.</p>
+                        <button type="button" class="btn btn-outline" data-form-reset>Send another message</button>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <footer style="margin-top:auto">
-        <div class="container text-center">
+                <aside class="contact-info" aria-label="Contact details">
+                    <div class="glass-card contact-item reveal">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                        <div><h3>Email Sales</h3><a href="mailto:sales@clinicflow.pk">sales@clinicflow.pk</a></div>
+                    </div>
+                    <div class="glass-card contact-item reveal delay-1">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-phone" aria-hidden="true"></i></span>
+                        <div><h3>Call Us</h3><a href="tel:+923001234567">+92 300 1234567</a></div>
+                    </div>
+                    <div class="glass-card contact-item reveal delay-2">
+                        <span class="icon-wrapper icon-wrapper--sm"><i class="fas fa-location-dot" aria-hidden="true"></i></span>
+                        <div><h3>Office Location</h3><p>Tariq Road, Karachi, Pakistan</p></div>
+                    </div>
+                    <div class="glass-card hours-card reveal delay-3">
+                        <h3><i class="fas fa-clock text-accent" aria-hidden="true"></i> Office Hours</h3>
+                        <ul class="hours-list">
+                            <li><span>Monday &ndash; Friday</span><strong>9:00 AM &ndash; 7:00 PM</strong></li>
+                            <li><span>Saturday</span><strong>10:00 AM &ndash; 4:00 PM</strong></li>
+                            <li><span>Sunday</span><strong>Closed</strong></li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="ClinicFlow home">
+                        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#00C9B1"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#0A1628"/></svg>
+                        <span class="logo-text"><span>Clinic</span>Flow</span>
+                    </a>
+                    <p>The clinic management system designed for modern healthcare facilities in Pakistan: tokens, displays, Urdu voice calling and digital prescriptions in one place.</p>
+                </div>
+                <div>
+                    <h2 class="footer-title">Product</h2>
+                    <ul class="footer-links">
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Request a Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Company</h2>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html#faq">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="footer-title">Get in Touch</h2>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:sales@clinicflow.pk">sales@clinicflow.pk</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+923001234567">+92 300 1234567</a></li>
+                        <li><i class="fas fa-location-dot" aria-hidden="true"></i><span>Tariq Road, Karachi, Pakistan</span></li>
+                    </ul>
+                </div>
+            </div>
             <div class="footer-bottom">
-                <div class="logo"><span style="color:#fff">Clinic</span>Flow</div>
-                <p>&copy; 2026 ClinicFlow System.</p>
+                <p>&copy; <span data-year>2026</span> ClinicFlow. A concept product. All rights reserved.</p>
+                <p>Designed &amp; built by <a href="https://github.com/abdullah-alam-dev" target="_blank" rel="noopener">Abdullah Alam</a> for SMIT.</p>
             </div>
         </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 </body>
 </html>
