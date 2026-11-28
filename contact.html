@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ClinicFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
+            <div class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="features.html" class="nav-item">Features</a>
+                <a href="how-it-works.html" class="nav-item">How It Works</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item">About</a>
+                <a href="contact.html" class="nav-item" style="color:var(--accent)">Contact</a>
+                <a href="contact.html" class="btn btn-primary">Request Demo</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container" style="padding-top: 10rem; padding-bottom: 2rem; text-align:center;">
+        <h1 class="section-title">Get in Touch</h1>
+        <p class="section-subtitle">Reach out to request a personalized demo, or ask any questions about our system.</p>
+    </header>
+
+    <section class="container" style="padding-bottom: 6rem;">
+        <div class="grid-2" style="gap: 4rem;">
+            <!-- Contact Form -->
+            <div class="glass-card">
+                <h3 style="margin-bottom:2rem; font-size:1.8rem">Send us a Message</h3>
+                <form action="#" method="POST">
+                    <div style="display:flex; gap:1.5rem">
+                        <div style="flex:1">
+                            <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Dr. Ali Ahmed">
+                        </div>
+                        <div style="flex:1">
+                            <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Clinic Name</label>
+                            <input type="text" class="form-control" placeholder="City Care Hospital">
+                        </div>
+                    </div>
+                    <div>
+                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Email Address</label>
+                        <input type="email" class="form-control" placeholder="doctor@clinic.com">
+                    </div>
+                    <div>
+                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Phone Number</label>
+                        <input type="tel" class="form-control" placeholder="0300 1234567">
+                    </div>
+                    <div>
+                        <label style="display:block; margin-bottom:0.5rem; color:var(--text-muted)">Your Message</label>
+                        <textarea class="form-control" placeholder="I would like to request a demo for my 3-doctor clinic..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%; border-radius:10px; padding:1rem; font-size:1.1rem">Submit Request</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div style="display:flex; flex-direction:column; justify-content:center">
+                <div style="margin-bottom:3rem">
+                    <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:2rem">
+                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Email Sales</h4>
+                            <p style="font-size:1.2rem; font-weight:700">sales@clinicflow.pk</p>
+                        </div>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:2rem">
+                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Call Us</h4>
+                            <p style="font-size:1.2rem; font-weight:700">+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:1.5rem">
+                        <div class="icon-wrapper" style="margin:0"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 style="color:var(--text-muted); font-size:0.9rem; margin:0">Office Location</h4>
+                            <p style="font-size:1.2rem; font-weight:700">Tariq Road, Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top:auto">
+        <div class="container text-center">
+            <div class="footer-bottom">
+                <div class="logo"><span style="color:#fff">Clinic</span>Flow</div>
+                <p>&copy; 2026 ClinicFlow System.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

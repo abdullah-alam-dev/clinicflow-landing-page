@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - ClinicFlow System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .feat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 6rem; }
+        .feat-img { width: 100%; height: 350px; background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(0,201,177,0.1)); border: 1px solid var(--glass-border); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 6rem; color: var(--accent); box-shadow: var(--glass-shadow); }
+        @media(max-width: 768px) { .feat-row { grid-template-columns: 1fr; gap: 2rem; text-align: center; } .feat-row:nth-child(even) .feat-content { order: -1; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span style="color:#fff">Clinic</span>Flow</a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
+            <div class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="features.html" class="nav-item" style="color:var(--accent)">Features</a>
+                <a href="how-it-works.html" class="nav-item">How It Works</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item">About</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <a href="contact.html" class="btn btn-primary">Request Demo</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container" style="padding-top: 10rem; padding-bottom: 4rem; text-align:center;">
+        <h1 class="section-title">Powerful Clinic Features</h1>
+        <p class="section-subtitle">Explore all the robust tools available in the ClinicFlow system designed to automate your entire workflow.</p>
+    </header>
+
+    <section class="container">
+        <!-- Feature 1 -->
+        <div class="feat-row">
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">Digital Token Management</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Eliminate the chaos of manual token distribution. Generate digital tokens sequentially or based on specific doctor queues. Manage walk-in and priority patients effortlessly from the reception panel.</p>
+                <ul style="list-style:none; line-height:2; color:var(--text-main)">
+                    <li><i class="fas fa-check" style="color:var(--accent); margin-right:10px"></i> Multi-doctor queue support</li>
+                    <li><i class="fas fa-check" style="color:var(--accent); margin-right:10px"></i> Priority/Emergency patient override</li>
+                </ul>
+            </div>
+            <div class="feat-img"><i class="fas fa-ticket-alt"></i></div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feat-row">
+            <div class="feat-img"><i class="fas fa-tv"></i></div>
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">LCD Display Integration</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Connect any Smart TV or LCD directly to the system. Provide clear visibility to patients in the waiting room regarding the current token being served across multiple rooms.</p>
+            </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feat-row">
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">Urdu Voice Calling System</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Automated Urdu speech announcements whenever a doctor clicks 'Call Next'. Make it accessible for all patients in Pakistan without relying on manual shouting from staff.</p>
+            </div>
+            <div class="feat-img"><i class="fas fa-volume-up"></i></div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feat-row">
+            <div class="feat-img"><i class="fas fa-user-md"></i></div>
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">Dedicated Doctor Panel</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">A clean interface for doctors to manage their queue, view patient medical history, add notes, and generate intelligent digital prescriptions in one click.</p>
+            </div>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feat-row">
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">Comprehensive Patient History</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Maintain lifetime secure records. Pull up any patient using their phone number to see previous diagnoses, prescriptions, and visit dates.</p>
+            </div>
+            <div class="feat-img"><i class="fas fa-file-medical-alt"></i></div>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feat-row">
+            <div class="feat-img"><i class="fas fa-chart-line"></i></div>
+            <div class="feat-content">
+                <h2 style="font-size:2.5rem; margin-bottom:1rem">Admin Dashboard & Analytics</h2>
+                <p style="color:var(--text-muted); font-size:1.1rem; margin-bottom:1rem">Overview daily clinic performance. See total revenue, patient count per doctor, waiting times, and comprehensive financial reports.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background:rgba(255,255,255,0.02); padding: 4rem 0; text-align:center; border-top:1px solid var(--glass-border)">
+        <div class="container">
+            <h2 style="margin-bottom:2rem; font-size:2rem">Experience the Full Flow</h2>
+            <a href="how-it-works.html" class="btn btn-primary">See How It Works</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top:none">
+                <div class="logo"><span style="color:#fff">Clinic</span>Flow</div>
+                <p>&copy; 2026 ClinicFlow System.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
