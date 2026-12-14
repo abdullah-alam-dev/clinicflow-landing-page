@@ -1,5 +1,7 @@
 <div align="center">
 
+![Animated ClinicFlow hero — a glowing ECG heartbeat line draws itself across a dark navy panel beneath the ClinicFlow name, beside a pulsing clinic cross](docs/readme/hero-heartbeat.svg)
+
 # 🏥 ClinicFlow
 
 ### The waiting room, reimagined — digital tokens, an LCD queue, and an Urdu voice calling the next patient.
@@ -65,6 +67,8 @@ flowchart LR
 
 Those six steps are the spine of the whole site: previewed on the home page, expanded into a timeline with **three role cards** (reception, doctor, admin) on [How It Works](https://abdullah-alam-dev.github.io/clinicflow-landing-page/how-it-works.html), and detailed feature-by-feature on [Features](https://abdullah-alam-dev.github.io/clinicflow-landing-page/features.html).
 
+![Animated queue cards flipping forward beside a calendar — token T-32 now calling, T-33 up next, T-34 waiting, mirroring the hero dashboard simulation](docs/readme/queue-cards.svg)
+
 ### The site itself — deliberately boring architecture, polished surface
 
 ```mermaid
@@ -83,6 +87,8 @@ flowchart TD
 One shared header, footer and design-token system across all six pages; **zero inline `style` attributes** anywhere; no framework, no bundler, no `package.json`, nothing to install. The JavaScript is an enhancement layer, never a requirement — content renders first, behaviour layers on top.
 
 ---
+
+![Animated stats divider with a travelling pulse — 6 pages, 3,144 hand-written lines, 5 responsive breakpoints and 9 JavaScript modules](docs/readme/stats-divider.svg)
 
 ## 🧾 The proof
 

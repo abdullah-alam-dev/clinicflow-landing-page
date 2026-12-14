@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">ClinicFlow by the numbers</title>
+  <desc id="desc">Animated divider showing 6 pages, 3,144 hand-written lines, 5 responsive breakpoints and 9 JavaScript modules.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A1628"/><stop offset=".5" stop-color="#0D2242"/><stop offset="1" stop-color="#062A33"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00C9B1" stop-opacity="0"/><stop offset=".25" stop-color="#00C9B1"/><stop offset=".75" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text{font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+      .flow{stroke-dasharray:10 14;animation:flow 1.2s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-24}}
+      .pop{transform-box:fill-box;transform-origin:center;animation:pop 4s ease-in-out infinite}
+      .p2{animation-delay:1s}.p3{animation-delay:2s}.p4{animation-delay:3s}
+      @keyframes pop{0%,100%{transform:scale(1)}12%{transform:scale(1.13)}24%{transform:scale(1)}}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.9s ease-in-out infinite}
+      @keyframes pulse{0%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(.95)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect width="1200" height="132" rx="22" fill="url(#bg)"/>
+  <path class="flow" d="M36 18 H520 l14-11 16 22 14-11 H1164" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <circle r="5" fill="#FFFFFF" filter="url(#glow)">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M36 18 H520 l14-11 16 22 14-11 H1164"/>
+  </circle>
+  <g text-anchor="middle">
+    <g class="pop"><text x="170" y="76" font-size="40" font-weight="800" fill="#FFFFFF">6</text></g>
+    <text x="170" y="106" font-size="16" font-weight="700" letter-spacing="2" fill="#8FB6D9">PAGES</text>
+    <g class="pop p2"><text x="440" y="76" font-size="40" font-weight="800" fill="#FFFFFF">3,144</text></g>
+    <text x="440" y="106" font-size="16" font-weight="700" letter-spacing="2" fill="#8FB6D9">HAND-WRITTEN LINES</text>
+    <g transform="translate(600,66)"><g class="pulse" fill="#00C9B1" filter="url(#glow)"><rect x="-5" y="-17" width="10" height="34" rx="3"/><rect x="-17" y="-5" width="34" height="10" rx="3"/></g></g>
+    <g class="pop p3"><text x="760" y="76" font-size="40" font-weight="800" fill="#FFFFFF">5</text></g>
+    <text x="760" y="106" font-size="16" font-weight="700" letter-spacing="2" fill="#8FB6D9">BREAKPOINTS</text>
+    <g class="pop p4"><text x="1030" y="76" font-size="40" font-weight="800" fill="#FFFFFF">9</text></g>
+    <text x="1030" y="106" font-size="16" font-weight="700" letter-spacing="2" fill="#8FB6D9">JS MODULES</text>
+  </g>
+  <g stroke="#7DD3FC" stroke-opacity=".18"><path d="M305 44 V104"/><path d="M895 44 V104"/></g>
+  <rect x="1" y="1" width="1198" height="130" rx="21" fill="none" stroke="#7DD3FC" stroke-opacity=".22"/>
+</svg>

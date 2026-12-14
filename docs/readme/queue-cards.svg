@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">ClinicFlow queue cards flipping forward</title>
+  <desc id="desc">Appointment token cards flip in sequence beside a calendar, showing token T-32 being called while the next patients wait.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1628"/><stop offset="1" stop-color="#0B2B3A"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00C9B1"/><stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#7DD3FC" fill-opacity=".13"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text{font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+      .flip{transform-box:fill-box;transform-origin:center;animation:flip 5.7s ease-in-out infinite}
+      .f2{animation-delay:1.9s}.f3{animation-delay:3.8s}
+      @keyframes flip{0%,72%,100%{transform:scaleX(1)}80%{transform:scaleX(.06)}88%{transform:scaleX(1.04)}93%{transform:scaleX(.985)}}
+      .bob{animation:bob 3.8s ease-in-out infinite}.b2{animation-delay:.5s}.b3{animation-delay:1s}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+      .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.9s ease-in-out infinite}
+      @keyframes pulse{0%,100%{transform:scale(1)}20%{transform:scale(1.18)}40%{transform:scale(.96)}}
+      .tick{stroke-dasharray:60;stroke-dashoffset:60;animation:tick 5.7s ease-out infinite}
+      @keyframes tick{0%,78%{stroke-dashoffset:60}90%,100%{stroke-dashoffset:0}}
+      .day{animation:day 3.8s ease-in-out infinite}.d2{animation-delay:.63s}.d3{animation-delay:1.26s}.d4{animation-delay:1.89s}.d5{animation-delay:2.52s}.d6{animation-delay:3.15s}
+      @keyframes day{0%,100%{opacity:.28}18%{opacity:1}}
+      .flow{stroke-dasharray:7 11;animation:flow 1.1s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-18}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}.tick{stroke-dashoffset:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="330" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="28" fill="url(#dots)"/>
+  <text x="64" y="66" font-size="34" font-weight="800" fill="#FFFFFF">The queue, called forward</text>
+  <text x="64" y="98" font-size="19" fill="#A9BED4">The hero dashboard simulation — a new token every 3.8 seconds.</text>
+
+  <!-- calendar -->
+  <g transform="translate(64,128)">
+    <rect width="196" height="158" rx="18" fill="#FFFFFF" fill-opacity=".06" stroke="#7DD3FC" stroke-opacity=".28"/>
+    <rect width="196" height="42" rx="18" fill="url(#hot)"/>
+    <rect y="24" width="196" height="18" fill="url(#hot)"/>
+    <text x="98" y="29" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="2" fill="#04202B">TODAY</text>
+    <g fill="#00C9B1">
+      <circle class="day" cx="34" cy="72" r="9"/><circle class="day d2" cx="66" cy="72" r="9"/><circle class="day d3" cx="98" cy="72" r="9"/><circle class="day d4" cx="130" cy="72" r="9"/><circle class="day d5" cx="162" cy="72" r="9"/>
+      <circle class="day d6" cx="34" cy="106" r="9"/><circle class="day" cx="66" cy="106" r="9"/><circle class="day d2" cx="98" cy="106" r="9"/><circle class="day d3" cx="130" cy="106" r="9"/><circle class="day d4" cx="162" cy="106" r="9"/>
+    </g>
+    <g class="pulse" transform="translate(98,138)" fill="#FFFFFF">
+      <rect x="-3.5" y="-11" width="7" height="22" rx="2"/><rect x="-11" y="-3.5" width="22" height="7" rx="2"/>
+    </g>
+  </g>
+
+  <path class="flow" d="M282 207 H318 M574 207 H610 M866 207 H902" stroke="#00C9B1" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <g fill="#00C9B1"><path d="M312 196 l16 11 -16 11z"/><path d="M604 196 l16 11 -16 11z"/><path d="M896 196 l16 11 -16 11z"/></g>
+
+  <!-- card 1 -->
+  <g class="bob"><g class="flip">
+    <rect x="338" y="128" width="220" height="158" rx="20" fill="url(#hot)" filter="url(#glow)"/>
+    <text x="448" y="164" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="3" fill="#04202B">NOW CALLING</text>
+    <text x="448" y="226" text-anchor="middle" font-size="58" font-weight="800" fill="#FFFFFF">T-32</text>
+    <text x="448" y="260" text-anchor="middle" font-size="19" font-weight="700" fill="#D9FFFA">Please proceed in</text>
+  </g></g>
+  <!-- card 2 -->
+  <g class="bob b2"><g class="flip f2">
+    <rect x="630" y="128" width="220" height="158" rx="20" fill="#FFFFFF" fill-opacity=".07" stroke="#7DD3FC" stroke-opacity=".35"/>
+    <text x="740" y="164" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="3" fill="#7DD3FC">UP NEXT</text>
+    <text x="740" y="226" text-anchor="middle" font-size="58" font-weight="800" fill="#FFFFFF">T-33</text>
+    <text x="740" y="260" text-anchor="middle" font-size="19" fill="#A9BED4">Queue shuffles forward</text>
+  </g></g>
+  <!-- card 3 -->
+  <g class="bob b3"><g class="flip f3">
+    <rect x="922" y="128" width="214" height="158" rx="20" fill="#FFFFFF" fill-opacity=".07" stroke="#7DD3FC" stroke-opacity=".35"/>
+    <text x="1029" y="164" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="3" fill="#7DD3FC">WAITING</text>
+    <text x="1002" y="226" text-anchor="middle" font-size="58" font-weight="800" fill="#FFFFFF">T-34</text>
+    <path class="tick" d="M1062 202 l14 15 l28 -32" fill="none" stroke="#00C9B1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1029" y="260" text-anchor="middle" font-size="19" fill="#A9BED4">Token issued</text>
+  </g></g>
+  <rect x="1" y="1" width="1198" height="328" rx="27" fill="none" stroke="#7DD3FC" stroke-opacity=".22"/>
+</svg>
